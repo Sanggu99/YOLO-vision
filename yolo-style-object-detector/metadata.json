@@ -1,0 +1,5 @@
+{
+  "name": "YOLO-Style Object Detector",
+  "description": "Upload images to detect objects with bounding boxes using Gemini Vision.",
+  "requestFramePermissions": []
+}
